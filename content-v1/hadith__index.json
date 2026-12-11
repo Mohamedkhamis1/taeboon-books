@@ -1,0 +1,88 @@
+{
+ "schema_version": 1,
+ "section": "hadith",
+ "section_title": "الحديث النبوي",
+ "books": [
+  {
+   "id": "bukhari",
+   "title": "صحيح البخاري",
+   "author": "الإمام محمد بن إسماعيل البخاري",
+   "hadiths": 7277,
+   "chapters": 97,
+   "file": "bukhari.json",
+   "bytes": 8370435
+  },
+  {
+   "id": "muslim",
+   "title": "صحيح مسلم",
+   "author": "الإمام مسلم بن الحجاج القشيري النيسابوري",
+   "hadiths": 7459,
+   "chapters": 57,
+   "file": "muslim.json",
+   "bytes": 7794531
+  },
+  {
+   "id": "abudawud",
+   "title": "سنن أبي داود",
+   "author": "الإمام سليمان بن الأشعث أبو داود السجستاني",
+   "hadiths": 5276,
+   "chapters": 43,
+   "file": "abudawud.json",
+   "bytes": 6461907
+  },
+  {
+   "id": "tirmidhi",
+   "title": "جامع الترمذي",
+   "author": "الإمام أبو عيسى محمد بن عيسى الترمذي",
+   "hadiths": 4053,
+   "chapters": 49,
+   "file": "tirmidhi.json",
+   "bytes": 6564695
+  },
+  {
+   "id": "nasai",
+   "title": "سنن النسائي",
+   "author": "الإمام أبو عبد الرحمن أحمد بن شعيب النسائي",
+   "hadiths": 5768,
+   "chapters": 52,
+   "file": "nasai.json",
+   "bytes": 6293345
+  },
+  {
+   "id": "ibnmajah",
+   "title": "سنن ابن ماجه",
+   "author": "الإمام محمد بن يزيد بن ماجه القزويني",
+   "hadiths": 4345,
+   "chapters": 38,
+   "file": "ibnmajah.json",
+   "bytes": 4863541
+  },
+  {
+   "id": "malik",
+   "title": "موطأ مالك",
+   "author": "الإمام مالك بن أنس",
+   "hadiths": 1860,
+   "chapters": 61,
+   "file": "malik.json",
+   "bytes": 1969582
+  },
+  {
+   "id": "ahmed",
+   "title": "مسند الإمام أحمد بن حنبل",
+   "author": "الإمام أحمد بن حنبل",
+   "hadiths": 1374,
+   "chapters": 8,
+   "file": "ahmed.json",
+   "bytes": 1621411
+  },
+  {
+   "id": "darimi",
+   "title": "سنن الدارمي",
+   "author": "الإمام أبو محمد عبد الرحمن بن عبد الله بن الدارمي",
+   "hadiths": 3406,
+   "chapters": 24,
+   "file": "darimi.json",
+   "bytes": 2819064
+  }
+ ]
+}
