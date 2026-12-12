@@ -2,5 +2,78 @@
  "version": 1,
  "reciter": "azk",
  "updated": "2026-12-12",
- "clips": []
+ "clips": [
+  {
+   "id": "azk-033-056-056",
+   "surah": 33,
+   "from": 56,
+   "to": 56,
+   "file": "033-056-056.mp3",
+   "duration": 23,
+   "bytes": 185925
+  },
+  {
+   "id": "azk-050-019-020",
+   "surah": 50,
+   "from": 19,
+   "to": 20,
+   "file": "050-019-020.mp3",
+   "duration": 95,
+   "bytes": 761455
+  },
+  {
+   "id": "azk-029-056-060",
+   "surah": 29,
+   "from": 56,
+   "to": 60,
+   "file": "029-056-060.mp3",
+   "duration": 90,
+   "bytes": 718614
+  },
+  {
+   "id": "azk-053-056-062",
+   "surah": 53,
+   "from": 56,
+   "to": 62,
+   "file": "053-056-062.mp3",
+   "duration": 40,
+   "bytes": 317792
+  },
+  {
+   "id": "azk-109-001-006",
+   "surah": 109,
+   "from": 1,
+   "to": 6,
+   "file": "109-001-006.mp3",
+   "duration": 45,
+   "bytes": 358543
+  },
+  {
+   "id": "azk-002-281-281",
+   "surah": 2,
+   "from": 281,
+   "to": 281,
+   "file": "002-281-281.mp3",
+   "duration": 41,
+   "bytes": 328898
+  },
+  {
+   "id": "azk-029-057-057",
+   "surah": 29,
+   "from": 57,
+   "to": 57,
+   "file": "029-057-057.mp3",
+   "duration": 12,
+   "bytes": 96064
+  },
+  {
+   "id": "azk-024-035-035",
+   "surah": 24,
+   "from": 35,
+   "to": 35,
+   "file": "024-035-035.mp3",
+   "duration": 85,
+   "bytes": 677027
+  }
+ ]
 }
